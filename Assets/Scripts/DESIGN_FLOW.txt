@@ -1,0 +1,377 @@
+-- ============================================
+-- TABLE 1: Booster Purchases (KEEP AS IS)
+-- ============================================
+-- Tracks booster pack purchases and opening status
+CREATE TABLE IF NOT EXISTS booster_purchases (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_profile_id UUID NOT NULL REFERENCES user_profiles(id) ON DELETE CASCADE,
+  wallet_address TEXT NOT NULL,
+  binder_id TEXT,
+  
+  -- Booster Pack Details
+  booster_pack_serial TEXT NOT NULL, -- "origins_booster_pack"
+  booster_pack_object_id TEXT, -- Blockchain object ID
+  booster_pack_name TEXT, -- "Origins Pack"
+  booster_pack_rarity TEXT, -- "common", "rare", "epic"
+  
+  -- Purchase Information
+  transaction_hash TEXT,
+  purchase_status TEXT DEFAULT 'pending', -- 'pending', 'completed', 'failed'
+  price_paid TEXT,
+  coin_type TEXT DEFAULT '0x2::sui::SUI',
+  
+  -- Opening Status
+  is_opened BOOLEAN DEFAULT FALSE,
+  opened_at TIMESTAMP WITH TIME ZONE,
+  open_transaction_hash TEXT,
+  
+  -- Blockchain Verification
+  blockchain_verified BOOLEAN DEFAULT FALSE,
+  last_blockchain_sync TIMESTAMP WITH TIME ZONE,
+  
+  -- Timestamps
+  purchased_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+-- ============================================
+-- TABLE 2: User Cards (NEW - REQUIRED)
+-- ============================================
+-- Tracks individual cards owned by users
+CREATE TABLE IF NOT EXISTS user_cards (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_profile_id UUID NOT NULL REFERENCES user_profiles(id) ON DELETE CASCADE,
+  booster_purchase_id UUID REFERENCES booster_purchases(id) ON DELETE SET NULL,
+  
+  -- Card Identity (from blockchain)
+  card_object_id TEXT NOT NULL UNIQUE, -- Blockchain object ID
+  card_serial TEXT NOT NULL, -- "card_001", "card_045", etc.
+  card_name TEXT, -- "Fire Dragon", "Lightning Strike"
+  
+  -- Card Properties
+  rarity TEXT NOT NULL, -- "common", "uncommon", "rare", "epic", "legendary"
+  card_type TEXT, -- "creature", "spell", "equipment"
+  element TEXT, -- "fire", "water", "earth", "air", "lightning"
+  
+  -- Card Stats (parsed from blockchain)
+  attack_power INTEGER,
+  defense_power INTEGER,
+  mana_cost INTEGER,
+  card_level INTEGER DEFAULT 1,
+  
+  -- Acquisition Details
+  obtained_from TEXT NOT NULL, -- "booster_pack", "trade", "reward", "airdrop"
+  obtained_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  
+  -- Deck & Collection Management
+  in_deck BOOLEAN DEFAULT FALSE,
+  deck_slot INTEGER, -- Position in deck (1-30)
+  is_favorite BOOLEAN DEFAULT FALSE,
+  
+  -- Blockchain Sync
+  blockchain_verified BOOLEAN DEFAULT TRUE,
+  last_blockchain_sync TIMESTAMP WITH TIME ZONE,
+  
+  -- Timestamps
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+-- ============================================
+-- TABLE 3: Card Catalog (NEW - REFERENCE DATA)
+-- ============================================
+-- Master catalog of all possible cards (for display purposes)
+CREATE TABLE IF NOT EXISTS card_catalog (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  card_serial TEXT NOT NULL UNIQUE, -- "card_001"
+  card_name TEXT NOT NULL,
+  
+  -- Card Properties
+  rarity TEXT NOT NULL,
+  card_type TEXT NOT NULL,
+  element TEXT,
+  
+  -- Base Stats
+  base_attack INTEGER,
+  base_defense INTEGER,
+  base_mana_cost INTEGER,
+  
+  -- Visual & Metadata
+  card_image_url TEXT,
+  card_description TEXT,
+  lore_text TEXT,
+  
+  -- Booster Pack Association
+  available_in_packs TEXT[], -- ["origins_booster_pack", "fire_pack"]
+  drop_rate_weight INTEGER DEFAULT 100, -- For rarity calculations
+  
+  -- Status
+  is_active BOOLEAN DEFAULT TRUE,
+  release_date TIMESTAMP WITH TIME ZONE,
+  
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+-- ============================================
+-- INDEXES
+-- ============================================
+
+-- Booster Purchases Indexes (existing)
+CREATE INDEX idx_booster_purchases_user_profile ON booster_purchases(user_profile_id);
+CREATE INDEX idx_booster_purchases_wallet ON booster_purchases(wallet_address);
+CREATE INDEX idx_booster_purchases_unopened ON booster_purchases(user_profile_id, is_opened) 
+  WHERE is_opened = FALSE;
+CREATE INDEX idx_booster_purchases_object_id ON booster_purchases(booster_pack_object_id);
+
+-- User Cards Indexes (new)
+CREATE INDEX idx_user_cards_user_profile ON user_cards(user_profile_id);
+CREATE INDEX idx_user_cards_booster ON user_cards(booster_purchase_id);
+CREATE INDEX idx_user_cards_object_id ON user_cards(card_object_id);
+CREATE INDEX idx_user_cards_serial ON user_cards(card_serial);
+CREATE INDEX idx_user_cards_rarity ON user_cards(user_profile_id, rarity);
+CREATE INDEX idx_user_cards_deck ON user_cards(user_profile_id, in_deck) 
+  WHERE in_deck = TRUE;
+
+-- Card Catalog Indexes (new)
+CREATE INDEX idx_card_catalog_serial ON card_catalog(card_serial);
+CREATE INDEX idx_card_catalog_rarity ON card_catalog(rarity);
+CREATE INDEX idx_card_catalog_active ON card_catalog(is_active) 
+  WHERE is_active = TRUE;
+
+-- ============================================
+-- TRIGGERS
+-- ============================================
+
+-- User Cards updated_at trigger
+CREATE OR REPLACE FUNCTION update_user_cards_updated_at()
+RETURNS TRIGGER AS $$
+BEGIN
+  NEW.updated_at = NOW();
+  RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+CREATE TRIGGER set_user_cards_updated_at
+  BEFORE UPDATE ON user_cards
+  FOR EACH ROW
+  EXECUTE FUNCTION update_user_cards_updated_at();
+
+-- Card Catalog updated_at trigger
+CREATE OR REPLACE FUNCTION update_card_catalog_updated_at()
+RETURNS TRIGGER AS $$
+BEGIN
+  NEW.updated_at = NOW();
+  RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+CREATE TRIGGER set_card_catalog_updated_at
+  BEFORE UPDATE ON card_catalog
+  FOR EACH ROW
+  EXECUTE FUNCTION update_card_catalog_updated_at();
+
+-- ============================================
+-- USEFUL VIEWS
+-- ============================================
+
+-- View 1: User Booster Inventory (enhanced with card count)
+CREATE OR REPLACE VIEW user_booster_inventory AS
+SELECT 
+  bp.id,
+  bp.user_profile_id,
+  bp.wallet_address,
+  bp.booster_pack_serial,
+  bp.booster_pack_object_id,
+  bp.booster_pack_name,
+  bp.is_opened,
+  bp.purchased_at,
+  bp.opened_at,
+  bp.open_transaction_hash,
+  up.name as username,
+  up.sui_address,
+  -- Count cards obtained from this booster
+  (SELECT COUNT(*) FROM user_cards uc WHERE uc.booster_purchase_id = bp.id) as cards_obtained
+FROM booster_purchases bp
+JOIN user_profiles up ON bp.user_profile_id = up.id
+WHERE bp.purchase_status = 'completed'
+ORDER BY bp.purchased_at DESC;
+
+-- View 2: User Card Collection Summary
+CREATE OR REPLACE VIEW user_card_collection AS
+SELECT 
+  uc.user_profile_id,
+  up.name as username,
+  up.sui_address,
+  COUNT(*) as total_cards,
+  COUNT(DISTINCT uc.card_serial) as unique_cards,
+  COUNT(*) FILTER (WHERE uc.rarity = 'common') as common_count,
+  COUNT(*) FILTER (WHERE uc.rarity = 'uncommon') as uncommon_count,
+  COUNT(*) FILTER (WHERE uc.rarity = 'rare') as rare_count,
+  COUNT(*) FILTER (WHERE uc.rarity = 'epic') as epic_count,
+  COUNT(*) FILTER (WHERE uc.rarity = 'legendary') as legendary_count,
+  COUNT(*) FILTER (WHERE uc.in_deck = TRUE) as cards_in_deck,
+  MAX(uc.obtained_at) as last_card_obtained
+FROM user_cards uc
+JOIN user_profiles up ON uc.user_profile_id = up.id
+GROUP BY uc.user_profile_id, up.name, up.sui_address;
+
+-- View 3: Detailed Card Collection (with catalog info)
+CREATE OR REPLACE VIEW user_cards_detailed AS
+SELECT 
+  uc.id,
+  uc.user_profile_id,
+  uc.card_object_id,
+  uc.card_serial,
+  uc.rarity,
+  uc.obtained_from,
+  uc.obtained_at,
+  uc.in_deck,
+  uc.is_favorite,
+  -- Join with catalog for full card details
+  cc.card_name,
+  cc.card_type,
+  cc.element,
+  cc.base_attack,
+  cc.base_defense,
+  cc.base_mana_cost,
+  cc.card_image_url,
+  cc.card_description,
+  -- Booster info if obtained from pack
+  bp.booster_pack_name,
+  bp.opened_at as pack_opened_at,
+  -- User info
+  up.name as username
+FROM user_cards uc
+LEFT JOIN card_catalog cc ON uc.card_serial = cc.card_serial
+LEFT JOIN booster_purchases bp ON uc.booster_purchase_id = bp.id
+JOIN user_profiles up ON uc.user_profile_id = up.id;
+
+-- View 4: Unopened Boosters (quick reference)
+CREATE OR REPLACE VIEW unopened_boosters AS
+SELECT 
+  bp.id,
+  bp.user_profile_id,
+  up.name as username,
+  up.sui_address,
+  bp.booster_pack_serial,
+  bp.booster_pack_object_id,
+  bp.booster_pack_name,
+  bp.purchased_at,
+  bp.price_paid
+FROM booster_purchases bp
+JOIN user_profiles up ON bp.user_profile_id = up.id
+WHERE bp.is_opened = FALSE 
+  AND bp.purchase_status = 'completed'
+ORDER BY bp.purchased_at ASC;
+```
+
+## 🎮 Game Data Flow
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    BOOSTER PACK LIFECYCLE                   │
+└─────────────────────────────────────────────────────────────┘
+ 
+1️⃣ PURCHASE PHASE
+   ├─ Player clicks "Buy Booster" (0.5 SUI)
+   ├─ Server creates pending record in booster_purchases
+   │  └─ is_opened: FALSE
+   │  └─ purchase_status: 'pending'
+   ├─ Transaction sent to wallet
+   └─ After confirmation:
+      └─ booster_purchases updated:
+         ├─ transaction_hash: "ABC123..."
+         ├─ booster_pack_object_id: "0xDEF456..."
+         ├─ purchase_status: 'completed'
+         └─ blockchain_verified: TRUE
+
+2️⃣ INVENTORY PHASE
+   ├─ Player sees unopened booster in inventory
+   ├─ UI shows: "Origins Pack - Unopened"
+   └─ Button: "Open Pack"
+
+3️⃣ OPENING PHASE
+   ├─ Player clicks "Open Pack"
+   ├─ Server prepares open_booster transaction
+   ├─ Transaction sent to wallet
+   └─ Smart contract executes:
+      ├─ Consumes booster pack object
+      ├─ Uses randomness to generate 10 cards
+      └─ Adds 10 card objects to binder
+
+4️⃣ CARD EXTRACTION PHASE (NEW - CRITICAL)
+   ├─ Server verifies open transaction
+   ├─ Extracts 10 card object IDs from blockchain
+   ├─ For each card:
+   │  ├─ Parse card_serial from blockchain data
+   │  ├─ Look up card details in card_catalog
+   │  └─ Insert into user_cards:
+   │     ├─ card_object_id: "0xCARD001..."
+   │     ├─ card_serial: "card_045"
+   │     ├─ rarity: "rare"
+   │     ├─ obtained_from: "booster_pack"
+   │     └─ booster_purchase_id: <booster_id>
+   └─ Update booster_purchases:
+      ├─ is_opened: TRUE
+      ├─ opened_at: NOW()
+      └─ open_transaction_hash: "XYZ789..."
+
+5️⃣ CARD REVEAL PHASE
+   ├─ Server returns 10 card details to Unity
+   ├─ Unity animates card reveal sequence
+   └─ Player sees all 10 cards with:
+      ├─ Card name
+      ├─ Rarity (with visual effects)
+      ├─ Card image
+      └─ Stats
+
+6️⃣ COLLECTION MANAGEMENT
+   ├─ Cards appear in player's collection
+   ├─ Player can:
+   │  ├─ View all cards
+   │  ├─ Filter by rarity/element
+   │  ├─ Add to deck
+   │  └─ Mark as favorite
+   └─ Deck builder shows only owned cards
+
+
+
+
+
+   1. Player clicks "Buy Booster" in Unity
+   ↓
+2. SuiContractManager.BuyBooster() called
+   ↓
+3. Server creates PENDING booster_purchases record
+   ↓
+4. Transaction sent to wallet → Player signs
+   ↓
+5. /verify-transaction detects successful purchase
+   ↓
+6. Updates booster_purchases:
+   - transaction_hash: "ABC123..."
+   - booster_pack_object_id: "0xDEF..."
+   - purchase_status: 'completed'
+   - blockchain_verified: true
+   ↓
+7. Player sees unopened booster in inventory ✅
+```
+
+## Missing Flow (Needs Implementation ❌)
+```
+8. Player clicks "Open Booster" button
+   ↓
+9. SuiContractManager.OpenBooster() → /open-booster endpoint
+   ↓
+10. Server prepares open_booster transaction
+   ↓
+11. Transaction sent to wallet → Player signs
+   ↓
+12. ❌ MISSING: Parse opened cards from blockchain
+   ↓
+13. ❌ MISSING: Insert cards into user_cards table
+   ↓
+14. ❌ MISSING: Update booster_purchases.is_opened = TRUE
+   ↓
+15. ❌ MISSING: Return card data to Unity for reveal animation

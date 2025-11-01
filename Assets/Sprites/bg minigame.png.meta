@@ -1,0 +1,2912 @@
+fileFormatVersion: 2
+guid: 49ea40c83a4764acab7201b8391f03a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8130270664454344608
+    second: bg minigame_0
+  - first:
+      213: 2404611707669169550
+    second: bg minigame_1
+  - first:
+      213: -8207721959592656110
+    second: bg minigame_2
+  - first:
+      213: 6506537691496295501
+    second: bg minigame_3
+  - first:
+      213: 4781959042759423516
+    second: bg minigame_4
+  - first:
+      213: 4980365843733242589
+    second: bg minigame_5
+  - first:
+      213: -5418446858156152430
+    second: bg minigame_6
+  - first:
+      213: -8904012016747356519
+    second: bg minigame_7
+  - first:
+      213: -7072917158161900598
+    second: bg minigame_8
+  - first:
+      213: -6336741382829566
+    second: bg minigame_9
+  - first:
+      213: -5266081819467742341
+    second: bg minigame_10
+  - first:
+      213: -9195086082840311860
+    second: bg minigame_11
+  - first:
+      213: 1740949951178234966
+    second: bg minigame_12
+  - first:
+      213: 7584737488580188399
+    second: bg minigame_13
+  - first:
+      213: 5477401461927988481
+    second: bg minigame_14
+  - first:
+      213: 1178807915374758944
+    second: bg minigame_15
+  - first:
+      213: 2480194582704772121
+    second: bg minigame_16
+  - first:
+      213: 4312867229005142255
+    second: bg minigame_17
+  - first:
+      213: -545457918055889461
+    second: bg minigame_18
+  - first:
+      213: -3258055429064706983
+    second: bg minigame_19
+  - first:
+      213: 7058805774098866948
+    second: bg minigame_20
+  - first:
+      213: 6253273589356677226
+    second: bg minigame_21
+  - first:
+      213: -7123007967089128811
+    second: bg minigame_22
+  - first:
+      213: -8570245261081299614
+    second: bg minigame_23
+  - first:
+      213: 7518014330415878953
+    second: bg minigame_24
+  - first:
+      213: -5233914564398328857
+    second: bg minigame_25
+  - first:
+      213: 1522003788151642647
+    second: bg minigame_26
+  - first:
+      213: -1382495870617315741
+    second: bg minigame_27
+  - first:
+      213: 4545282870369493359
+    second: bg minigame_28
+  - first:
+      213: -3878317112232035004
+    second: bg minigame_29
+  - first:
+      213: 2641098776990121493
+    second: bg minigame_30
+  - first:
+      213: -1083337844972221011
+    second: bg minigame_31
+  - first:
+      213: 2367180289415212261
+    second: bg minigame_32
+  - first:
+      213: 5730966203057658781
+    second: bg minigame_33
+  - first:
+      213: 8418767246550373657
+    second: bg minigame_34
+  - first:
+      213: -5973950279858716945
+    second: bg minigame_35
+  - first:
+      213: 1724157919711808511
+    second: bg minigame_36
+  - first:
+      213: 2703971078319071457
+    second: bg minigame_37
+  - first:
+      213: 7296849257639748135
+    second: bg minigame_38
+  - first:
+      213: 4948090978069790649
+    second: bg minigame_39
+  - first:
+      213: -5082283502384888959
+    second: bg minigame_40
+  - first:
+      213: 6521640333911179375
+    second: bg minigame_41
+  - first:
+      213: 8529863478884700159
+    second: bg minigame_42
+  - first:
+      213: 4165158173097855520
+    second: bg minigame_43
+  - first:
+      213: 2769791219176121202
+    second: bg minigame_44
+  - first:
+      213: -8568562088010209092
+    second: bg minigame_45
+  - first:
+      213: -5168929096458164836
+    second: bg minigame_46
+  - first:
+      213: 6907115852648478822
+    second: bg minigame_47
+  - first:
+      213: -8608620966751351708
+    second: bg minigame_48
+  - first:
+      213: 5093304809456071910
+    second: bg minigame_49
+  - first:
+      213: 471802216011459474
+    second: bg minigame_50
+  - first:
+      213: 80385998347954702
+    second: bg minigame_51
+  - first:
+      213: 9014909085003983564
+    second: bg minigame_52
+  - first:
+      213: -6220338973338705139
+    second: bg minigame_53
+  - first:
+      213: 2985621895997033894
+    second: bg minigame_54
+  - first:
+      213: -1066163496685843010
+    second: bg minigame_55
+  - first:
+      213: -5903724076960817002
+    second: bg minigame_56
+  - first:
+      213: 1815223824063661038
+    second: bg minigame_57
+  - first:
+      213: -145297684825117729
+    second: bg minigame_58
+  - first:
+      213: -4419388256642585631
+    second: bg minigame_59
+  - first:
+      213: 5778826135000067210
+    second: bg minigame_60
+  - first:
+      213: 6345291809490624829
+    second: bg minigame_61
+  - first:
+      213: 142374305083618294
+    second: bg minigame_62
+  - first:
+      213: 5677694714981021573
+    second: bg minigame_63
+  - first:
+      213: 1301633805349122002
+    second: bg minigame_64
+  - first:
+      213: 1816722131440511571
+    second: bg minigame_65
+  - first:
+      213: 4177399334427317271
+    second: bg minigame_66
+  - first:
+      213: 678129997412550765
+    second: bg minigame_67
+  - first:
+      213: 5935267393002807859
+    second: bg minigame_68
+  - first:
+      213: 1201742856731866823
+    second: bg minigame_69
+  - first:
+      213: -5389594850757576430
+    second: bg minigame_70
+  - first:
+      213: -1104469027763921277
+    second: bg minigame_71
+  - first:
+      213: 6133208471215166509
+    second: bg minigame_72
+  - first:
+      213: -6477031670291750034
+    second: bg minigame_73
+  - first:
+      213: 2160762201466613284
+    second: bg minigame_74
+  - first:
+      213: -2909428788704124006
+    second: bg minigame_75
+  - first:
+      213: 1126995408105813071
+    second: bg minigame_76
+  - first:
+      213: -5242167930407822658
+    second: bg minigame_77
+  - first:
+      213: -1093703451277286603
+    second: bg minigame_78
+  - first:
+      213: -7013004117216955898
+    second: bg minigame_79
+  - first:
+      213: -5687019810424749096
+    second: bg minigame_80
+  - first:
+      213: -228589552169186202
+    second: bg minigame_81
+  - first:
+      213: -676810177201787197
+    second: bg minigame_82
+  - first:
+      213: 2434588652240364100
+    second: bg minigame_83
+  - first:
+      213: 6506451976711296983
+    second: bg minigame_84
+  - first:
+      213: 7400631733370862298
+    second: bg minigame_85
+  - first:
+      213: 4180045462505558425
+    second: bg minigame_86
+  - first:
+      213: 2873847814982957205
+    second: bg minigame_87
+  - first:
+      213: 3463957365583587477
+    second: bg minigame_88
+  - first:
+      213: 5717572076515092048
+    second: bg minigame_89
+  - first:
+      213: -6638257910070517667
+    second: bg minigame_90
+  - first:
+      213: -8832242992712123789
+    second: bg minigame_91
+  - first:
+      213: -6076434066414577719
+    second: bg minigame_92
+  - first:
+      213: 3294806036291762032
+    second: bg minigame_93
+  - first:
+      213: 915704619133521058
+    second: bg minigame_94
+  - first:
+      213: 7167657529389671349
+    second: bg minigame_95
+  - first:
+      213: -6942126346903631208
+    second: bg minigame_96
+  - first:
+      213: 2159022154696543294
+    second: bg minigame_97
+  - first:
+      213: 1775303378062668061
+    second: bg minigame_98
+  - first:
+      213: 4392241901791049181
+    second: bg minigame_99
+  - first:
+      213: 6684422355277613984
+    second: bg minigame_100
+  - first:
+      213: -1936744531888936017
+    second: bg minigame_101
+  - first:
+      213: 8213385678871575271
+    second: bg minigame_102
+  - first:
+      213: 4627713037245994277
+    second: bg minigame_103
+  - first:
+      213: -2711738189658680730
+    second: bg minigame_104
+  - first:
+      213: -2069083750816574101
+    second: bg minigame_105
+  - first:
+      213: -5661597836195609223
+    second: bg minigame_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bg minigame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af8492e71684d070800000000000000
+      internalID: 8130270664454344608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85cd52ab95ee5120800000000000000
+      internalID: 2404611707669169550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 231
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138e473d50581e80800000000000000
+      internalID: -8207721959592656110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 223
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ca35bae8ddb4a50800000000000000
+      internalID: 6506537691496295501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_4
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 223
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16742ad96eec5240800000000000000
+      internalID: 4781959042759423516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_5
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 231
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd265370950dd1540800000000000000
+      internalID: 4980365843733242589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_6
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 223
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29965496a4fcdc4b0800000000000000
+      internalID: -5418446858156152430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_7
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 231
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ed6f90f389e6480800000000000000
+      internalID: -8904012016747356519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 223
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb9efd8153f7dd90800000000000000
+      internalID: -7072917158161900598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_9
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 223
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ac7dc64cc79eff0800000000000000
+      internalID: -6336741382829566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_10
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 231
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b738b707c7e1be6b0800000000000000
+      internalID: -5266081819467742341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_11
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 223
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc74a21eced746080800000000000000
+      internalID: -9195086082840311860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 231
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c56b3b1c8192810800000000000000
+      internalID: 1740949951178234966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_13
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 223
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe819696f86624960800000000000000
+      internalID: 7584737488580188399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_14
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 223
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d4c6eeb93a30c40800000000000000
+      internalID: 5477401461927988481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_15
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 231
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc45ead87fb5010800000000000000
+      internalID: 1178807915374758944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_16
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 223
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91457f315db6b6220800000000000000
+      internalID: 2480194582704772121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_17
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 173
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8564ce4e16adb30800000000000000
+      internalID: 4312867229005142255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_18
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 193
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5ca5ad9e42e68f0800000000000000
+      internalID: -545457918055889461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_19
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 173
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954b01469df09c2d0800000000000000
+      internalID: -3258055429064706983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_20
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 194
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403a3afc37ae5f160800000000000000
+      internalID: 7058805774098866948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_21
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 194
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68cfe0c23718c650800000000000000
+      internalID: 6253273589356677226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_22
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 173
+        width: 55
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a00654efdf52d90800000000000000
+      internalID: -7123007967089128811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_23
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 193
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2653647975f501980800000000000000
+      internalID: -8570245261081299614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 173
+        width: 55
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9231cbc833a555860800000000000000
+      internalID: 7518014330415878953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_25
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 194
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e35b442f666d57b0800000000000000
+      internalID: -5233914564398328857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_26
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 194
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ad393a16e3f1510800000000000000
+      internalID: 1522003788151642647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_27
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 173
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3661968945360dce0800000000000000
+      internalID: -1382495870617315741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_28
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 193
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61aa0c40b6141f30800000000000000
+      internalID: 4545282870369493359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_29
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 173
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d371772237d2ac0800000000000000
+      internalID: -3878317112232035004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_30
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 194
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ef633385117a420800000000000000
+      internalID: 2641098776990121493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_31
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 194
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad81b248f537f0f0800000000000000
+      internalID: -1083337844972221011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_32
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 165
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec66ed6ee9e9d020800000000000000
+      internalID: 2367180289415212261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_33
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 165
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b5501d56b788f40800000000000000
+      internalID: 5730966203057658781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_34
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 165
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9151459c43875d470800000000000000
+      internalID: 8418767246550373657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_35
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 165
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feefc2f2fd3481da0800000000000000
+      internalID: -5973950279858716945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_36
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 165
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb49153e707de710800000000000000
+      internalID: 1724157919711808511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_37
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 165
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e063269e5f668520800000000000000
+      internalID: 2703971078319071457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_38
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 165
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722a03d4dbd934560800000000000000
+      internalID: 7296849257639748135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_39
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 165
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf3a2847862ba440800000000000000
+      internalID: 4948090978069790649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_40
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 165
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1834588e41a1879b0800000000000000
+      internalID: -5082283502384888959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60c2af9455818a50800000000000000
+      internalID: 6521640333911179375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 135
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff008114a9206670800000000000000
+      internalID: 8529863478884700159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_43
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 115
+        width: 55
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a00dc5a4d9dc930800000000000000
+      internalID: 4165158173097855520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_44
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 135
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2732df85076407620800000000000000
+      internalID: 2769791219176121202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_45
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 114
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8a54cdd2a561980800000000000000
+      internalID: -8568562088010209092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_46
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 135
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c952e687f564448b0800000000000000
+      internalID: -5168929096458164836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_47
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 135
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668f493c5410bdf50800000000000000
+      internalID: 6907115852648478822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_48
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 115
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c4ec657d8088880800000000000000
+      internalID: -8608620966751351708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_49
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 135
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4fa6c1dbd0fa640800000000000000
+      internalID: 5093304809456071910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_50
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 114
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bea91ad9d2c8600800000000000000
+      internalID: 471802216011459474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_51
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 135
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ae17cb3a69d1100800000000000000
+      internalID: 80385998347954702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_52
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 135
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaaa1ebc046b1d70800000000000000
+      internalID: 9014909085003983564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_53
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 115
+        width: 55
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03e0a719aaeca9a0800000000000000
+      internalID: -6220338973338705139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_54
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 135
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad0880cb4f0f6920800000000000000
+      internalID: 2985621895997033894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_55
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 114
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd4d83d2f93431f0800000000000000
+      internalID: -1066163496685843010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_56
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 135
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69064d43b32c11ea0800000000000000
+      internalID: -5903724076960817002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 107
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee304255378f03910800000000000000
+      internalID: 1815223824063661038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_58
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 107
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbef45868ccbfdf0800000000000000
+      internalID: -145297684825117729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_59
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 107
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb2946abcd2ba2c0800000000000000
+      internalID: -4419388256642585631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_60
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 107
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c2c6390c3823050800000000000000
+      internalID: 5778826135000067210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_61
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 107
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3162ec28410f0850800000000000000
+      internalID: 6345291809490624829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_62
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 107
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3f6a71da0d9f100800000000000000
+      internalID: 142374305083618294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_63
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 107
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5877e85f2493bce40800000000000000
+      internalID: 5677694714981021573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_64
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 107
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df6973bc05501210800000000000000
+      internalID: 1301633805349122002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_65
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 107
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a2a14372b463910800000000000000
+      internalID: 1816722131440511571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_66
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 107
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7145e75df8a19f930800000000000000
+      internalID: 4177399334427317271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_67
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 56
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68cf47c3a3396900800000000000000
+      internalID: 678129997412550765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_68
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 76
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33224ee5f3e4e5250800000000000000
+      internalID: 5935267393002807859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_69
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 56
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6bdd6d2c27da010800000000000000
+      internalID: 1201742856731866823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_70
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 77
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219f15dd9005435b0800000000000000
+      internalID: -5389594850757576430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_71
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 77
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ed5be55432ca0f0800000000000000
+      internalID: -1104469027763921277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_72
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 56
+        width: 55
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2452340c988d1550800000000000000
+      internalID: 6133208471215166509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_73
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 76
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e632e4d3306fc16a0800000000000000
+      internalID: -6477031670291750034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_74
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 56
+        width: 55
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e228626c19cfd10800000000000000
+      internalID: 2160762201466613284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_75
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 77
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93eef57ee1af97d0800000000000000
+      internalID: -2909428788704124006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_76
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 77
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44b4a34a54e3af00800000000000000
+      internalID: 1126995408105813071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_77
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 56
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebad81f9a041047b0800000000000000
+      internalID: -5242167930407822658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_78
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 76
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533aff8718262d0f0800000000000000
+      internalID: -1093703451277286603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_79
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 56
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6027ee079edccae90800000000000000
+      internalID: -7013004117216955898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_80
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 77
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d306011d95a311b0800000000000000
+      internalID: -5687019810424749096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_81
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 77
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c079f6303e3dcf0800000000000000
+      internalID: -228589552169186202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_82
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 48
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cea48fcabc7b96f0800000000000000
+      internalID: -676810177201787197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_83
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442ebfeea7569c120800000000000000
+      internalID: 2434588652240364100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_84
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 48
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7d304a99f8b4a50800000000000000
+      internalID: 6506451976711296983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_85
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 48
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adabd0de95354b660800000000000000
+      internalID: 7400631733370862298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_86
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 48
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99190a98331820a30800000000000000
+      internalID: 4180045462505558425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_87
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 48
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59877968c55f1e720800000000000000
+      internalID: 2873847814982957205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_88
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 48
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59825b40fd2721030800000000000000
+      internalID: 3463957365583587477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_89
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 48
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056ef56b285e85f40800000000000000
+      internalID: 5717572076515092048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_90
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 48
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50e1de0a9b20e3a0800000000000000
+      internalID: -6638257910070517667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37af5791bc19d6580800000000000000
+      internalID: -8832242992712123789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_92
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7d642396b2caba0800000000000000
+      internalID: -6076434066414577719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_93
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077bbf422a089bd20800000000000000
+      internalID: 3294806036291762032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_94
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 18
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac43aedf7c35bc00800000000000000
+      internalID: 915704619133521058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_95
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 0
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3ecee0c82a87360800000000000000
+      internalID: 7167657529389671349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_96
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 19
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89acde25edc98af90800000000000000
+      internalID: -6942126346903631208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_97
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 19
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cc2e0f53366fd10800000000000000
+      internalID: 2159022154696543294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_98
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 0
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11f9f1340523a810800000000000000
+      internalID: 1775303378062668061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_99
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 18
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd577d31db064fc30800000000000000
+      internalID: 4392241901791049181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_100
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab800f67b6d3cc50800000000000000
+      internalID: 6684422355277613984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_101
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 19
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab641c0c1d4f15e0800000000000000
+      internalID: -1936744531888936017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_102
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 19
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eabb6032cecbf170800000000000000
+      internalID: 8213385678871575271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_103
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 55
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525dd7b1d70f83040800000000000000
+      internalID: 4627713037245994277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_104
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 18
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6629881eb78fd5ad0800000000000000
+      internalID: -2711738189658680730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_105
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 0
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b659b068a432943e0800000000000000
+      internalID: -2069083750816574101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bg minigame_106
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 19
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975c070b3c6fd61b0800000000000000
+      internalID: -5661597836195609223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bg minigame_0: 8130270664454344608
+      bg minigame_1: 2404611707669169550
+      bg minigame_10: -5266081819467742341
+      bg minigame_100: 6684422355277613984
+      bg minigame_101: -1936744531888936017
+      bg minigame_102: 8213385678871575271
+      bg minigame_103: 4627713037245994277
+      bg minigame_104: -2711738189658680730
+      bg minigame_105: -2069083750816574101
+      bg minigame_106: -5661597836195609223
+      bg minigame_11: -9195086082840311860
+      bg minigame_12: 1740949951178234966
+      bg minigame_13: 7584737488580188399
+      bg minigame_14: 5477401461927988481
+      bg minigame_15: 1178807915374758944
+      bg minigame_16: 2480194582704772121
+      bg minigame_17: 4312867229005142255
+      bg minigame_18: -545457918055889461
+      bg minigame_19: -3258055429064706983
+      bg minigame_2: -8207721959592656110
+      bg minigame_20: 7058805774098866948
+      bg minigame_21: 6253273589356677226
+      bg minigame_22: -7123007967089128811
+      bg minigame_23: -8570245261081299614
+      bg minigame_24: 7518014330415878953
+      bg minigame_25: -5233914564398328857
+      bg minigame_26: 1522003788151642647
+      bg minigame_27: -1382495870617315741
+      bg minigame_28: 4545282870369493359
+      bg minigame_29: -3878317112232035004
+      bg minigame_3: 6506537691496295501
+      bg minigame_30: 2641098776990121493
+      bg minigame_31: -1083337844972221011
+      bg minigame_32: 2367180289415212261
+      bg minigame_33: 5730966203057658781
+      bg minigame_34: 8418767246550373657
+      bg minigame_35: -5973950279858716945
+      bg minigame_36: 1724157919711808511
+      bg minigame_37: 2703971078319071457
+      bg minigame_38: 7296849257639748135
+      bg minigame_39: 4948090978069790649
+      bg minigame_4: 4781959042759423516
+      bg minigame_40: -5082283502384888959
+      bg minigame_41: 6521640333911179375
+      bg minigame_42: 8529863478884700159
+      bg minigame_43: 4165158173097855520
+      bg minigame_44: 2769791219176121202
+      bg minigame_45: -8568562088010209092
+      bg minigame_46: -5168929096458164836
+      bg minigame_47: 6907115852648478822
+      bg minigame_48: -8608620966751351708
+      bg minigame_49: 5093304809456071910
+      bg minigame_5: 4980365843733242589
+      bg minigame_50: 471802216011459474
+      bg minigame_51: 80385998347954702
+      bg minigame_52: 9014909085003983564
+      bg minigame_53: -6220338973338705139
+      bg minigame_54: 2985621895997033894
+      bg minigame_55: -1066163496685843010
+      bg minigame_56: -5903724076960817002
+      bg minigame_57: 1815223824063661038
+      bg minigame_58: -145297684825117729
+      bg minigame_59: -4419388256642585631
+      bg minigame_6: -5418446858156152430
+      bg minigame_60: 5778826135000067210
+      bg minigame_61: 6345291809490624829
+      bg minigame_62: 142374305083618294
+      bg minigame_63: 5677694714981021573
+      bg minigame_64: 1301633805349122002
+      bg minigame_65: 1816722131440511571
+      bg minigame_66: 4177399334427317271
+      bg minigame_67: 678129997412550765
+      bg minigame_68: 5935267393002807859
+      bg minigame_69: 1201742856731866823
+      bg minigame_7: -8904012016747356519
+      bg minigame_70: -5389594850757576430
+      bg minigame_71: -1104469027763921277
+      bg minigame_72: 6133208471215166509
+      bg minigame_73: -6477031670291750034
+      bg minigame_74: 2160762201466613284
+      bg minigame_75: -2909428788704124006
+      bg minigame_76: 1126995408105813071
+      bg minigame_77: -5242167930407822658
+      bg minigame_78: -1093703451277286603
+      bg minigame_79: -7013004117216955898
+      bg minigame_8: -7072917158161900598
+      bg minigame_80: -5687019810424749096
+      bg minigame_81: -228589552169186202
+      bg minigame_82: -676810177201787197
+      bg minigame_83: 2434588652240364100
+      bg minigame_84: 6506451976711296983
+      bg minigame_85: 7400631733370862298
+      bg minigame_86: 4180045462505558425
+      bg minigame_87: 2873847814982957205
+      bg minigame_88: 3463957365583587477
+      bg minigame_89: 5717572076515092048
+      bg minigame_9: -6336741382829566
+      bg minigame_90: -6638257910070517667
+      bg minigame_91: -8832242992712123789
+      bg minigame_92: -6076434066414577719
+      bg minigame_93: 3294806036291762032
+      bg minigame_94: 915704619133521058
+      bg minigame_95: 7167657529389671349
+      bg minigame_96: -6942126346903631208
+      bg minigame_97: 2159022154696543294
+      bg minigame_98: 1775303378062668061
+      bg minigame_99: 4392241901791049181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
